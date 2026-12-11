@@ -14,6 +14,12 @@ Multi-location campaign audit, week-over-week anomaly detection, and a formatted
 
 All thresholds and math are Python. The optional Gemini takeaway only narrates facts that Python already computed. The rules are documented in [docs/audit-playbook.md](docs/audit-playbook.md).
 
+## Dashboard
+
+![Streamlit dashboard for Apex Dental Group: KPI cards, offline Account Team Takeaway and filterable audit flags](docs/screenshots/dashboard.png)
+
+Select a brand, read the KPI cards and the takeaway, then filter flags by brand, severity and rule. The download button writes the `.xlsx` tracker for the selected brand.
+
 ## Quickstart
 
 Requires Python 3.11+.

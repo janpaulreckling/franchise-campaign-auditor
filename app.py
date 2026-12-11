@@ -121,6 +121,8 @@ if not metrics_df.empty:
     metrics_df = metrics_df[
         ["location_id", "location_name", "spend", "budget_prorated", "pacing_pct", "clicks", "conversions", "calls", "cpc", "cpa"]
     ]
+    # pacing_pct is a ratio (1.40 = 140%); scale it for the "%" display format.
+    metrics_df["pacing_pct"] = metrics_df["pacing_pct"] * 100
     st.dataframe(
         metrics_df,
         width="stretch",
