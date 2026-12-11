@@ -4,6 +4,25 @@ Multi-location campaign audit, week-over-week anomaly detection, and a formatted
 
 > **Disclaimer.** GridScale AI and all franchise brands (Apex Dental Group, IronCore Fitness, ClearView Home Services) are fictional entities created with synthetic datasets to model multi-location marketing operations and audit workflows.
 
+## Executive Summary
+
+**Problem.** Multi-location franchise brands run paid media across hundreds of locations. Budgets drift, call tracking breaks, campaigns keep spending while paused, and UTM tags go missing. Technical Account Managers usually find these problems weeks late, in spreadsheets.
+
+**What the auditor detects.** Per location and week over week, it flags:
+- budget over- and underpacing (CRITICAL above 120 %, WARNING above 110 %)
+- missing or broken call tracking with active spend
+- paused campaigns that still spend, and invalid UTM tags
+- geo radius above the allowed limit
+- CPC and CPA spikes, zero-conversion spend burn, and call-volume drops
+
+All checks are deterministic Python. The optional Gemini takeaway only narrates results that Python has already computed.
+
+**Deliverables.**
+- **Live dashboard:** [gridscale-franchise-auditor.streamlit.app](https://gridscale-franchise-auditor.streamlit.app/). Choose a brand, run the audit, read the KPI cards and the takeaway, and filter flags by brand, severity and rule.
+- **Excel tracker:** a four-tab `.xlsx` (Executive_Summary, Audit_Flags, Location_Metrics, Cleaned_Data) with live formulas and red/yellow highlights, ready for the Account Team.
+
+Result on the synthetic data: 3 brands, 45 locations, 12 flags, all 12 planted issues found, no false positives.
+
 ## What it does
 
 1. Ingests messy per-brand CSV exports (Google Ads, Meta Ads, LinkedIn Ads, call tracking) plus `location_config.csv`.
