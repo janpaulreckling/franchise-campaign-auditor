@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "franchise-campaign-auditor"
+version = "0.1.0"
+description = "Multi-location campaign audit, WoW anomaly detection and Excel tracker prototype (GridScale AI, fictional)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.6",
+    "pandas>=2.2",
+    "openpyxl>=3.1.2",
+    "streamlit>=1.50",
+]
+
+[project.optional-dependencies]
+live = ["google-genai>=1.0"]
+dev = ["pytest>=8.0", "ruff>=0.5"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+src = ["src", "tests", "app.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# Optional[...] and (str, Enum) are kept on purpose for readability across pydantic/typing.
+ignore = ["UP007", "UP042", "UP045", "B008"]

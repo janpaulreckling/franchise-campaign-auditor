@@ -1,0 +1,16 @@
+location_id,location_name,brand,monthly_budget_target,requires_call_tracking,call_tracking_active,campaign_status,configured_radius_miles,max_allowed_radius_miles
+APX-001,Apex Location 01,Apex Dental Group,3600,TRUE,TRUE,ACTIVE,10,15
+APX-002,Apex Location 02,Apex Dental Group,3200,TRUE,TRUE,ACTIVE,21,25
+APX-003,Apex Location 03,Apex Dental Group,3000,TRUE,TRUE,ACTIVE,14,25
+APX-004,Apex Location 04,Apex Dental Group,3200,TRUE,TRUE,ACTIVE,14,15
+APX-005,Apex Location 05,Apex Dental Group,2800,TRUE,TRUE,ACTIVE,10,15
+APX-006,Apex Location 06,Apex Dental Group,3000,TRUE,TRUE,ACTIVE,15,15
+APX-007,Apex Location 07,Apex Dental Group,3400,TRUE,FALSE,ACTIVE,19,25
+APX-008,Apex Location 08,Apex Dental Group,3200,TRUE,TRUE,ACTIVE,22,25
+APX-009,Apex Location 09,Apex Dental Group,2800,TRUE,TRUE,ACTIVE,13,25
+APX-010,Apex Location 10,Apex Dental Group,3400,TRUE,TRUE,ACTIVE,15,20
+APX-011,Apex Location 11,Apex Dental Group,3000,TRUE,TRUE,ACTIVE,8,20
+APX-012,Apex Location 12,Apex Dental Group,2800,TRUE,FALSE,ACTIVE,11,25
+APX-013,Apex Location 13,Apex Dental Group,2800,TRUE,TRUE,ACTIVE,15,15
+APX-014,Apex Location 14,Apex Dental Group,3400,TRUE,TRUE,ACTIVE,15,25
+APX-015,Apex Location 15,Apex Dental Group,2800,TRUE,TRUE,ACTIVE,9,20

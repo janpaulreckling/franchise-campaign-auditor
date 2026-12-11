@@ -1,0 +1,16 @@
+location_id,location_name,brand,monthly_budget_target,requires_call_tracking,call_tracking_active,campaign_status,configured_radius_miles,max_allowed_radius_miles
+ICF-001,IronCore Location 01,IronCore Fitness,3400,FALSE,TRUE,ACTIVE,14,25
+ICF-002,IronCore Location 02,IronCore Fitness,3200,FALSE,TRUE,ACTIVE,21,25
+ICF-003,IronCore Location 03,IronCore Fitness,3400,FALSE,TRUE,PAUSED,11,15
+ICF-004,IronCore Location 04,IronCore Fitness,3000,FALSE,TRUE,ACTIVE,12,15
+ICF-005,IronCore Location 05,IronCore Fitness,2800,FALSE,TRUE,ACTIVE,8,20
+ICF-006,IronCore Location 06,IronCore Fitness,2800,FALSE,TRUE,ACTIVE,14,20
+ICF-007,IronCore Location 07,IronCore Fitness,3400,FALSE,TRUE,ACTIVE,13,25
+ICF-008,IronCore Location 08,IronCore Fitness,3600,FALSE,TRUE,ACTIVE,13,20
+ICF-009,IronCore Location 09,IronCore Fitness,3400,FALSE,TRUE,PAUSED,8,15
+ICF-010,IronCore Location 10,IronCore Fitness,3000,FALSE,TRUE,ACTIVE,12,20
+ICF-011,IronCore Location 11,IronCore Fitness,3400,FALSE,TRUE,ACTIVE,25,25
+ICF-012,IronCore Location 12,IronCore Fitness,3400,FALSE,TRUE,ACTIVE,14,15
+ICF-013,IronCore Location 13,IronCore Fitness,3200,FALSE,TRUE,ACTIVE,9,15
+ICF-014,IronCore Location 14,IronCore Fitness,3400,FALSE,TRUE,ACTIVE,15,20
+ICF-015,IronCore Location 15,IronCore Fitness,3000,FALSE,TRUE,ACTIVE,12,25

@@ -1,0 +1,16 @@
+location_id,location_name,brand,monthly_budget_target,requires_call_tracking,call_tracking_active,campaign_status,configured_radius_miles,max_allowed_radius_miles
+CVH-001,ClearView Location 01,ClearView Home Services,3200,TRUE,TRUE,ACTIVE,8,25
+CVH-002,ClearView Location 02,ClearView Home Services,3000,TRUE,TRUE,ACTIVE,45,25
+CVH-003,ClearView Location 03,ClearView Home Services,3000,TRUE,TRUE,ACTIVE,14,15
+CVH-004,ClearView Location 04,ClearView Home Services,3600,TRUE,TRUE,ACTIVE,24,25
+CVH-005,ClearView Location 05,ClearView Home Services,3600,TRUE,TRUE,ACTIVE,24,25
+CVH-006,ClearView Location 06,ClearView Home Services,3200,TRUE,TRUE,ACTIVE,16,25
+CVH-007,ClearView Location 07,ClearView Home Services,2800,TRUE,TRUE,ACTIVE,20,25
+CVH-008,ClearView Location 08,ClearView Home Services,3200,TRUE,TRUE,ACTIVE,14,15
+CVH-009,ClearView Location 09,ClearView Home Services,3600,TRUE,TRUE,ACTIVE,35,15
+CVH-010,ClearView Location 10,ClearView Home Services,3000,TRUE,TRUE,ACTIVE,14,25
+CVH-011,ClearView Location 11,ClearView Home Services,2800,TRUE,TRUE,ACTIVE,11,25
+CVH-012,ClearView Location 12,ClearView Home Services,2800,TRUE,TRUE,ACTIVE,14,20
+CVH-013,ClearView Location 13,ClearView Home Services,3000,TRUE,TRUE,ACTIVE,10,20
+CVH-014,ClearView Location 14,ClearView Home Services,3600,TRUE,TRUE,ACTIVE,20,20
+CVH-015,ClearView Location 15,ClearView Home Services,3600,TRUE,TRUE,ACTIVE,11,25

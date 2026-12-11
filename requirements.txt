@@ -1,0 +1,12 @@
+# Runtime
+pydantic>=2.6
+pandas>=2.2
+openpyxl>=3.1.2
+streamlit>=1.50
+
+# Optional live Gemini takeaway (only used when GEMINI_API_KEY is set)
+google-genai>=1.0
+
+# Dev / CI
+pytest>=8.0
+ruff>=0.5
